@@ -40,6 +40,8 @@
   };
 
   home.packages = with pkgs; [
+    cmake-lint
+    haskellPackages.haskell-debug-adapter
     hlint
   ];
 }
