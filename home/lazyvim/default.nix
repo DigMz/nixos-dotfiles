@@ -29,6 +29,7 @@
           cmake = langDefaults;
           python = langDefaults;
           markdown = langDefaults;
+          haskell = langDefaults;
         };
       editor.telescope.enable = true;
       ui.alpha.enable = true;
@@ -37,4 +38,8 @@
       coding.nvim-cmp.enable = true;
     };
   };
+
+  home.packages = with pkgs; [
+    hlint
+  ];
 }
