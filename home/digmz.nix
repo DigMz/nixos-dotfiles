@@ -118,6 +118,8 @@
         prismlauncher
         krita
 
+        deadlock-mod-manager
+
         obs-studio
 
         zoom-us
