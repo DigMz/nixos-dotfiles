@@ -88,6 +88,26 @@
     libinput.enable = true;
   };
 
+  # Trigger the service whenever the AC adapter state changes
+  services.udev.extraRules = ''
+    SUBSYSTEM=="power_supply", KERNEL=="ACAD", TAG+="systemd", ENV{SYSTEMD_WANTS}+="power-profile-auto.service"
+  '';
+
+  # Set the profile based on charger state (also runs once at boot)
+  systemd.services.power-profile-auto = {
+    wantedBy = [ "multi-user.target" ];
+    after = [ "power-profiles-daemon.service" ];
+    wants = [ "power-profiles-daemon.service" ];
+    serviceConfig.Type = "oneshot";
+    script = ''
+      if [ "$(cat /sys/class/power_supply/ACAD/online)" = "1" ]; then
+        ${pkgs.power-profiles-daemon}/bin/powerprofilesctl set performance
+      else
+        ${pkgs.power-profiles-daemon}/bin/powerprofilesctl set power-saver
+      fi
+    '';
+  };
+
   # Define a user account. Don't forget to set a password with ‘passwd’.
   users.users.digmz = {
     isNormalUser = true;
