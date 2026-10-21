@@ -13,7 +13,7 @@
     ./wayle
     ./rofi
     ./xdg
-    ./zen-browser
+    ./zen_browser
     ./lazyvim
     ./quickshell
     ./starship
@@ -118,8 +118,6 @@
         prismlauncher
         krita
 
-        deadlock-mod-manager
-
         obs-studio
 
         zoom-us
@@ -128,9 +126,8 @@
         tuxedo
 
         codex
-      ])
-      ++ [
-        inputs.zen-browser.packages.${pkgs.system}.default
-      ];
+
+        deadlock-mod-manager
+      ]);
   };
 }

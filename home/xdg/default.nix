@@ -21,11 +21,11 @@
       "text/x-python" = "nvim.desktop";
 
       # Default web browser
-      "text/html" = "zen-browser.desktop";
-      "application/pdf" = "zen-browser.desktop"; # PDFs
-      "application/xhtml+xml" = "zen-browser.desktop";
-      "x-scheme-handler/http" = "zen-browser.desktop";
-      "x-scheme-handler/https" = "zen-browser.desktop";
+      "text/html" = "zen-beta.desktop";
+      "application/pdf" = "zen-beta.desktop"; # PDFs
+      "application/xhtml+xml" = "zen-beta.desktop";
+      "x-scheme-handler/http" = "zen-beta.desktop";
+      "x-scheme-handler/https" = "zen-beta.desktop";
     };
   };
 

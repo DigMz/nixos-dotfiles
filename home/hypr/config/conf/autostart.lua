@@ -1,5 +1,5 @@
 local neovim = "kitty nvim"
-local browser = "zen-browser"
+local browser = "zen-beta"
 local scripts_dir = "~/.config/hypr/scripts/"
 local wallpaper_change_sh = scripts_dir .. "change_wallpaper.sh "
 local wallpaper_dir = "~/Pictures/Wallpapers/"
