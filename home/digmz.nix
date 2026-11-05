@@ -118,6 +118,8 @@
         prismlauncher
         krita
 
+        ryubing
+
         obs-studio
 
         zoom-us
@@ -126,8 +128,6 @@
         tuxedo
 
         codex
-
-        deadlock-mod-manager
       ]);
   };
 }
