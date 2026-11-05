@@ -13,6 +13,7 @@ local wallpaper = wallpaper_dir .. "digital-render.jpg"
 hl.on("hyprland.start", function()
   hl.exec_cmd("systemctl --user restart hypridle")
   hl.exec_cmd("systemctl --user restart hyprpolkitagent")
+  hl.exec_cmd("systemctl --user restart opentabletdriver")
 
 	hl.exec_cmd("wayle shell")
 	hl.exec_cmd("wayle panel start")
