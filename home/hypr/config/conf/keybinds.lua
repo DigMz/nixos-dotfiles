@@ -2,7 +2,7 @@ local terminal = "kitty"
 local fileManager = "dolphin"
 local menu = "$HOME/dotfiles/nixos/home/rofi/launcher/launcher.sh"
 local neovim = "kitty nvim"
-local browser = "zen"
+local browser = "zen-beta"
 local powermenu = "${HOME}/dotfiles/nixos/home/rofi/powermenu/powermenu.sh"
 
 local super = "SUPER" -- Sets "Windows" key as main modifier
