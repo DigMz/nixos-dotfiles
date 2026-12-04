@@ -202,6 +202,7 @@
     kdeconnect.enable = true;
     kclock.enable = true;
     partition-manager.enable = true;
+    nix-ld.enable = true;
   };
 
   # Some programs need SUID wrappers, can be configured further or are
