@@ -30,6 +30,7 @@
           python = langDefaults;
           markdown = langDefaults;
           haskell = langDefaults;
+          lean = langDefaults;
         };
       editor.telescope.enable = true;
       ui.alpha.enable = true;
